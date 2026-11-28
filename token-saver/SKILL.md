@@ -15,7 +15,7 @@ Renew automatically (no need to ask) when any of these is true:
 
 ## Steps
 1. **Read the old thread briefly.** Skim the latest messages and any open items. Do not re-read everything.
-2. **Write a headings-only summary** with these sections, one short line per item:
+2. **Write a headings-only summary** (template: `handoff-template.md`) with these sections, one short line per item:
    - Published / done
    - Waiting for review or checking
    - Waiting for the user's go-ahead
