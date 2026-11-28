@@ -20,6 +20,13 @@ It also adds a few general habits: don't re-read big files, read only the parts 
 ## Install
 Copy the `token-saver` folder into your skills folder (for example `~/.claude/skills/token-saver/`) or upload `SKILL.md` as a custom skill.
 
+## Ask for it manually
+You don't have to wait for the automatic trigger. Paste this any time:
+
+```
+Renew this thread using the token-saver skill.
+```
+
 ## Notes
 Renewal works best where Claude can open new threads and save memory. Where it can't, Claude will give you the summary to paste into a new conversation yourself.
 
@@ -49,6 +56,13 @@ MIT
 
 ## التثبيت
 انسخ مجلد `token-saver` إلى مجلد المهارات (مثل `~/.claude/skills/token-saver/`) أو ارفع `SKILL.md` كمهارة مخصصة.
+
+## اطلبها يدويًا
+لا تحتاج لانتظار التشغيل التلقائي. الصق هذا في أي وقت:
+
+```
+جدّد هذا الخيط بمهارة token-saver.
+```
 
 ## ملاحظة
 يعمل التجديد بأفضل صورة حيث يستطيع Claude فتح خيوط جديدة وحفظ الذاكرة. وإن لم يستطع، سيعطيك الملخص لتلصقه في محادثة جديدة بنفسك.

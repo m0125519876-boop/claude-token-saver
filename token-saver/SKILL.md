@@ -23,7 +23,8 @@ Renew automatically (no need to ask) when any of these is true:
 3. **Open a new thread with the same title**, and put in its first message: the standing rules (preferences, approvals, limits the user set) plus the summary. Do not start any work until the user says so, unless they asked for it.
 4. **Archive the old thread**: rename it with an "Archive" prefix and close or resolve it. Approvals given in the old thread do not carry over.
 5. **Tell the user in one line** that the thread was renewed and the new one is ready.
-6. **Save the renewal to memory** (date, thread name) so later sessions know it happened.
+6. **If you cannot open threads yourself**, write the summary and standing rules as one ready-to-paste block and ask the user to start the new conversation with it.
+7. **Save the renewal to memory** (date, thread name) so later sessions know it happened.
 
 ## General token-saving habits
 - Do not re-read large files that were already read; keep notes of what matters.
